@@ -1,0 +1,7 @@
+tickrail.prizrak-free android 1.3.1 12655847 d0842fc034f966e249a927d7785f4e76b6565a08c5dbf5a8a6c2520b7677cdbf https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Free-Android-1.3.1.geode
+tickrail.prizrak-free ios 1.3.1 11526354 e5b0c4cdf83a0058834dc79759515a53e892918a938d648eca61a78b9f2235d9 https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Free-iPhone-1.3.1.geode
+tickrail.prizrak-free pc 1.3.1 13963016 3c730cce43cff2d9b5ff0d4378b38bc06ee1ac62373e89b1b8c4a3e68c4a9b49 https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Free-PC-1.3.1.geode
+tickrail.prizrak android 1.11.1 25845027 8f95a79f51e28648ad0a41092d8911017a42cd85981f5e667d27149f1e00667f https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Premium-Android-1.11.1.geode
+tickrail.prizrak ios 1.11.1 24609507 91ba5977c6f4cfd0918e0841fa02eb85b5a662ab5ab1550d3be192a64947d218 https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Premium-iPhone-1.11.1.geode
+tickrail.prizrak pc 1.11.1 26355058 16f3c6b8d033c65b6f32aef8d57284cefe7714ae8f3066433e8bb59a773c162d https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Premium-PC-1.11.1.geode
+sign Y8JBKJ3LZGZ6H24BMJ3LEYXXUTPJENKMEPQ369Z5PLCRS43ZFW2LG9RSGMRGTRLA9VSTVW6PQXYCURMHTWBPRJJF5J9QL28QU4DRJN2
