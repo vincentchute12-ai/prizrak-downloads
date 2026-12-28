@@ -1,7 +1,7 @@
-tickrail.prizrak-free android 1.3.2 12664271 1858cf4e61f14c152eeee4337be0aac09df15fd866fd9376b9d13debcdf7bfcd https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/free-v1.3.2/Prizrak-Free-Android-1.3.2.geode
-tickrail.prizrak-free ios 1.3.2 11531511 ed635a90fb7be346cc8120dd242aac637f2b6b16dc195a0e638aca247aa8eaa5 https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/free-v1.3.2/Prizrak-Free-iPhone-1.3.2.geode
-tickrail.prizrak-free pc 1.3.2 13970601 676b592503358c0b446d995f2d18d2c205ad5d7c3ffdbba34483aca627a39784 https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/free-v1.3.2/Prizrak-Free-PC-1.3.2.geode
+tickrail.prizrak-free android 1.3.3 12666339 b091f9dbfd9724831b2f524ea5a31847f629369b259e66705c4b5b3c579d6cc2 https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/free-v1.3.3/Prizrak-Free-Android-1.3.3.geode
+tickrail.prizrak-free ios 1.3.3 11532790 929ba198b6460e425e6a4d49e85442198dc5cbe0d08a19da28292afc5fcf433e https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/free-v1.3.3/Prizrak-Free-iPhone-1.3.3.geode
+tickrail.prizrak-free pc 1.3.3 13972110 58393fae2150a3595a589182844b95275eaeeb2bc50d7f8f5f99384e30a06a5a https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/free-v1.3.3/Prizrak-Free-PC-1.3.3.geode
 tickrail.prizrak android 1.11.1 25845027 8f95a79f51e28648ad0a41092d8911017a42cd85981f5e667d27149f1e00667f https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Premium-Android-1.11.1.geode
 tickrail.prizrak ios 1.11.1 24609507 91ba5977c6f4cfd0918e0841fa02eb85b5a662ab5ab1550d3be192a64947d218 https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Premium-iPhone-1.11.1.geode
 tickrail.prizrak pc 1.11.1 26355058 16f3c6b8d033c65b6f32aef8d57284cefe7714ae8f3066433e8bb59a773c162d https://github.com/vincentchute12-ai/prizrak-downloads/releases/download/v1.11.1/Prizrak-Premium-PC-1.11.1.geode
-sign 2Q89C6ABU6J8KJK3QQCMSWEP3HVLLBR36V7T548PMJAGDVY87WNMBQDAQCME6GZSYQD9ADG4AT8574J7B3M7F9P7R7CLR8RR4RJYN9J
+sign ZLB97GTDQ8ZMYPKJWZTM7AU8P3KSL9SHAVYTL5P9JXPJARYSMKMBGAYU8ZTNDR9Q9YT8KHY69K5QGG784XPK2CU82EM48T94V54CJ22
